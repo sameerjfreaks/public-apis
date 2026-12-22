@@ -2766,6 +2766,7 @@ API | Description | Auth | HTTPS | CORS |
 | [VulDB](https://vuldb.com/?doc.api) | VulDB API allows to initiate queries for one or more items along with transactional bots | `apiKey` | Yes | Unknown |
 | [Website Security Scanner](https://rapidapi.com/Hitler-HlDevZDwP/api/website-security-scanner-api) | Passive website security audit: TLS, security headers, exposed files and a 0-100 score | `apiKey` | Yes | Unknown |
 | [Who Got Hacked](https://whogothacked.com/developers) | Breach records from US regulator filings and Have I Been Pwned, by organization or domain | No | Yes | Yes |
+| [WhoisFreaks](https://whoisfreaks.com/documentation) | WHOIS, WHOIS history, reverse WHOIS, DNS history and subdomain lookups | `apiKey` | Yes | Unknown |
 
 **[⬆ Back to Index](#index)**
 <br >
